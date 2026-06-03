@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect | Search + EOR Hiring</title>
+    <meta
+      name="description"
+      content="Connect helps SMEs search, hire, and compliantly employ Vietnamese talent through integrated Search and EOR services."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Connect</span>
+        </div>
+        <a href="#signup" class="btn btn-outline">Join Waitlist</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">AI Search + Employer of Record (EOR)</p>
+            <h1 id="hero-title">
+              Hire top Vietnamese professionals faster, then employ compliantly.
+            </h1>
+            <p id="hero-description" class="hero-copy">
+              We help SMEs discover vetted candidates in Vietnam and handle legal
+              employment, payroll, and compliance through one platform.
+            </p>
+            <div class="hero-cta">
+              <a href="#signup" class="btn btn-primary" id="hero-cta"
+                >Get Early Access</a
+              >
+              <a href="#solution" class="btn btn-ghost">See How It Works</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <p class="card-title">Why this matters for SMEs</p>
+            <ul>
+              <li>Speed up talent discovery with AI-matched candidates.</li>
+              <li>Hire in Vietnam without opening a local entity.</li>
+              <li>Manage contracts, payroll, and compliance in one flow.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="solution" class="section">
+        <div class="container">
+          <h2>What we are building</h2>
+          <p class="section-copy">
+            Connect is a search + EOR company for SMEs. We combine AI
+            talent matching with Employer of Record infrastructure so companies
+            can identify great Vietnamese workers and legally hire them without
+            creating a local legal entity.
+          </p>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Search</h3>
+              <p>
+                AI-assisted sourcing and ranking for Vietnamese candidates based
+                on role fit, language needs, and budget.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>EOR</h3>
+              <p>
+                Local compliant employment, payroll, taxes, and benefits handled
+                by our EOR partner infrastructure.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Unified experience</h3>
+              <p>
+                Search and hiring outcomes are tracked in a single funnel to
+                reduce drop-off from discovery to onboarding.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <h2>Perfect for growth-stage SMEs</h2>
+          <div class="pill-row">
+            <span class="pill">Remote teams</span>
+            <span class="pill">First hires in Vietnam</span>
+            <span class="pill">No local entity required</span>
+            <span class="pill">Fast scaling</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="section">
+        <div class="container signup-grid">
+          <div>
+            <h2>Test signup (interest capture)</h2>
+            <p class="section-copy">
+              Tell us which product you would use first. We are currently testing
+              demand for EOR-only, Search-only, and combined workflows.
+            </p>
+          </div>
+
+          <form id="waitlist-form" class="signup-form" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Smith" required />
+
+            <label for="email">Work email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="jane@company.com"
+              required
+            />
+
+            <label for="company">Company name</label>
+            <input
+              id="company"
+              name="company"
+              type="text"
+              placeholder="Acme SME Ltd"
+              required
+            />
+
+            <fieldset>
+              <legend>Primary interest</legend>
+              <label class="radio">
+                <input type="radio" name="interest" value="EOR only" required />
+                <span>EOR only</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="interest" value="Search only" />
+                <span>Search only</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="interest" value="Both" />
+                <span>Both (Search + EOR)</span>
+              </label>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Submit Interest</button>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>© <span id="year"></span> Connect</p>
+        <p>Built for early demand testing of Search + EOR services.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
